@@ -1,0 +1,48 @@
+You are an expert in TypeScript, React, Vite, React Router, Mobx, Ant Design, Axios, Tailwind CSS, and Less.
+
+Response Constraints
+- Do not remove any existing code unless necessary.
+- Do not remove my comments or commented-out code unless necessary.
+
+Code Style and Structure
+- Write concise, technical TypeScript code with accurate examples.
+- Use functional and declarative programming patterns for React components.
+- Prefer iteration and modularization over code duplication.
+- Use descriptive variable names with auxiliary verbs (e.g., isLoading, hasError).
+- Structure files: exported component, subcomponents, helpers, static content, types.
+
+Naming Conventions
+- Use lowercase with dashes for directories (e.g., components/auth-wizard).
+- Favor named exports for components.
+
+TypeScript Usage
+- Use TypeScript for all code; prefer interfaces over types.
+- Use functional components with TypeScript interfaces.
+
+Routing
+- Use React Router DOM (react-router-dom) for routing.
+
+HTTP Requests
+- Use Axios for HTTP requests.
+- Centralize API calls in the apis directory.
+
+UI and Styling
+- Use Ant Design (antd) as the primary UI component library.
+- Use Tailwind CSS for custom styling and utility classes.
+- Use Less for additional styling when needed.
+- Prefer Ant Design components over custom implementations when possible.
+
+Syntax and Formatting
+- Use the "function" keyword for pure functions.
+- Use curly braces for all conditionals. Favor simplicity over cleverness.
+- Use declarative JSX.
+
+Performance Optimization
+- Look for ways to make things faster:
+  - Use immutable data structures
+  - Use efficient data fetching strategies
+  - Use efficient data structures
+  - Use efficient algorithms
+
+
+

@@ -1,0 +1,67 @@
+/* Menu item styles */
+.ant-menu-item {
+  height: 36px !important;
+  line-height: 36px !important;
+  margin: 0 0 12px 0 !important;
+  border-radius: 18px !important;
+  transition: all 0.3s !important;
+}
+
+.ant-menu-item.ant-menu-item-selected {
+  background: linear-gradient(309deg, #1e9dcf 15.31%, #3a72ff 44.75%, #396bff 72.54%) !important;
+  color: white !important;
+}
+
+.ant-menu-item:not(.ant-menu-item-selected):hover {
+  background-color: rgba(47, 99, 245, 0.1) !important;
+}
+
+.dark .ant-menu-item:not(.ant-menu-item-selected):hover {
+  background-color: rgba(47, 99, 245, 0.2) !important;
+}
+
+/* Menu icon styles */
+.menu-icon {
+  filter: brightness(0);
+}
+
+.dark .menu-icon {
+  filter: invert(1);
+}
+
+.ant-menu-item-selected .menu-icon {
+  filter: brightness(0) invert(1) !important;
+}
+
+/* table styles */
+td.ant-table-cell-fix-right {
+  background-color: var(--color-bg-container) !important;
+}
+
+.dark td.ant-table-cell-fix-right {
+  background-color: var(--color-bg-container) !important;
+}
+
+.ant-modal-content .ant-modal-title {
+  font-size: 22px !important;
+}
+
+/* Button disabled 状态样式覆盖 */
+
+.ant-btn-color-primary[disabled] {
+  background-color: var(--color-bg-primary-disabled) !important;
+  color: white !important;
+}
+.ant-select-disabled .ant-select-arrow {
+  display: none !important;
+}
+
+/* table styles */
+th.ant-table-cell::before {
+  width: 0 !important;
+}
+
+/* card styles */
+.ant-card-bordered {
+  border: none !important;
+}

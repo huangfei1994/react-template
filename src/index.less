@@ -1,0 +1,106 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Satoshi';
+  src: url('./assets/fonts/Satoshi-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  font-family:
+    'Roboto',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    'PingFang SC',
+    'Hiragino Sans GB',
+    'Microsoft YaHei',
+    'Helvetica Neue',
+    Helvetica,
+    Arial,
+    sans-serif;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+#root {
+  min-width: 1024px;
+}
+
+.ant-app {
+  height: 100%;
+}
+
+/* 整个滚动条 */
+::-webkit-scrollbar {
+  width: 10px; /* 垂直滚动条宽度 */
+  height: 10px; /* 水平滚动条高度 */
+}
+
+/* 滚动条轨道 */
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+/* 滚动条轨道 */
+.dark ::-webkit-scrollbar-track {
+  background: #3d3f4d;
+  border-radius: 10px;
+}
+
+/* 滚动条滑块 */
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+/* 滚动条滑块在悬停时 */
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+:root {
+  /* 亮色主题默认值 */
+  --color-primary: #1d63f0;
+  --color-bg-primary: #1d63f0;
+  --color-bg-primary-disabled: #8eb1f7;
+  --color-bg-default: #f7f7f8;
+  --color-bg-container: #ffffff;
+  --color-bg-container-hover: #f7f7f8;
+  --color-bg-secondary: #f0f0f1;
+  --color-bg-tertiary: #ffffff;
+  --color-bg-pop: #ffffff;
+  --color-text-primary: #0f1222;
+  --color-text-secondary: rgba(15, 18, 34, 0.6);
+  --color-text-disabled: rgba(15, 18, 34, 0.4);
+  --color-text-placeholder: rgba(15, 18, 34, 0.3);
+  --color-text-error: #f04030;
+  --color-border-primary: rgba(15, 18, 34, 0.18);
+}
+
+/* 暗色主题值 */
+.dark {
+  --color-primary: #568af4;
+  --color-bg-primary: #568af4;
+  --color-bg-primary-disabled: #113b90;
+  --color-bg-default: #0f1222;
+  --color-bg-container: #222534;
+  --color-bg-container-hover: #2c2e3d;
+  --color-bg-secondary: #3a3d4a;
+  --color-bg-tertiary: #2b2d3d;
+  --color-bg-pop: #2c2e3d;
+  --color-text-primary: rgba(255, 255, 255, 0.95);
+  --color-text-secondary: rgba(255, 255, 255, 0.75);
+  --color-text-disabled: rgba(255, 255, 255, 0.5);
+  --color-text-placeholder: rgba(255, 255, 255, 0.4);
+  --color-text-error: #f04030;
+  --color-border-primary: rgba(255, 255, 255, 0.25);
+}
